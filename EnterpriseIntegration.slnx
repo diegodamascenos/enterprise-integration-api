@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EnterpriseIntegration.Api/EnterpriseIntegration.Api.csproj" />
+    <Project Path="src/EnterpriseIntegration.Application/EnterpriseIntegration.Application.csproj" />
+    <Project Path="src/EnterpriseIntegration.Domain/EnterpriseIntegration.Domain.csproj" />
+    <Project Path="src/EnterpriseIntegration.Infrastructure/EnterpriseIntegration.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EnterpriseIntegration.IntegrationTests/EnterpriseIntegration.IntegrationTests.csproj" />
+    <Project Path="tests/EnterpriseIntegration.UnitTests/EnterpriseIntegration.UnitTests.csproj" />
+  </Folder>
+</Solution>
